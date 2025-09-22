@@ -1,2 +1,2 @@
 # shail-verse
-This is starting journey of coding
+This is starting journey of coding.
